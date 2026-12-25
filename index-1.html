@@ -9,8 +9,8 @@
     />
     <meta http-equiv="x-ua-compatible" content="ie=edge" />
 
-    <title>Harmoni - Home 1</title>
-    <link rel="shortcut icon" href="assets/images/favicon.png" />
+    <title>Eventz R - Home</title>
+    <link rel="shortcut icon" href="./eventz_r.png" />
 
     <!-- fraimwork - css include -->
     <link
@@ -70,6 +70,106 @@
 
     <!-- custom css include -->
     <link rel="stylesheet" type="text/css" href="assets/css/style.css" />
+    
+    <!-- EventzR Custom Styles -->
+    <style>
+      /* Header Logo - Medium Professional Size */
+      .header-section .site-logo-wrapper img {
+        max-width: 200px;
+        height: auto;
+        display: block;
+      }
+      
+      /* Logo Alignment - Perfect Left Alignment */
+      .header-section .site-logo-wrapper {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        height: 100%;
+      }
+      
+      .header-section .col-lg-3 {
+        display: flex;
+        align-items: center;
+      }
+      
+      /* Header Padding - Clean and Balanced */
+      .sticky-header-section .header-bottom {
+        padding: 20px 0px;
+      }
+      
+      /* Menu Item Spacing - Reduced and Modern */
+      .sticky-header-section .header-bottom .menu-item-list > ul > li {
+        margin-right: 8px;
+      }
+      
+      .sticky-header-section .header-bottom .menu-item-list > ul > li > a {
+        padding: 8px 16px;
+        font-size: 15px;
+      }
+      
+      /* Menu Alignment - Properly Centered */
+      .sticky-header-section .header-bottom .menu-item-list {
+        padding: 0px;
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        height: 100%;
+      }
+      
+      .sticky-header-section .header-bottom .menu-item-list > ul {
+        display: flex;
+        align-items: center;
+        margin: 0;
+        padding: 0;
+      }
+      
+      /* Row Alignment - Vertical Center */
+      .header-section .header-bottom .row {
+        align-items: center;
+      }
+      
+      /* Footer Logo - Medium Professional Size */
+      .footer-section .footer-logo img {
+        max-width: 180px;
+        height: auto;
+        display: block;
+      }
+      
+      /* Footer Logo Alignment and Spacing - Left Aligned */
+      .footer-section .footer-logo {
+        display: flex;
+        align-items: flex-start;
+        justify-content: flex-start;
+        margin-bottom: 25px;
+      }
+      
+      /* Responsive Design - Maintain on smaller screens */
+      @media (max-width: 991px) {
+        .header-section .site-logo-wrapper img {
+          max-width: 160px;
+        }
+        
+        .sticky-header-section .header-bottom .menu-item-list > ul > li {
+          margin-right: 5px;
+        }
+        
+        .sticky-header-section .header-bottom .menu-item-list > ul > li > a {
+          padding: 6px 12px;
+          font-size: 14px;
+        }
+      }
+      
+      @media (max-width: 767px) {
+        .header-section .site-logo-wrapper img {
+          max-width: 140px;
+        }
+        
+        .sticky-header-section .header-bottom {
+          padding: 15px 0px;
+        }
+      }
+    </style>
   </head>
 
   <body>
@@ -101,7 +201,7 @@
               <div class="site-logo-wrapper">
                 <a href="index-1.html" class="logo">
                   <img
-                    src="assets/images/1.site-logo.png"
+                    src="./eventz_r.png"
                     alt="logo_not_found"
                   />
                 </a>
@@ -113,229 +213,29 @@
             <div class="col-lg-9">
               <div class="mainmenu-wrapper">
                 <div class="row">
-                  <!-- menu-item-list - start -->
-                  <div class="col-lg-12">
-                    <div class="menu-item-list ul-li clearfix">
-                      <ul>
-                        <li class="menu-item-has-children active">
-                          <a href="#!">Home</a>
-                          <ul class="sub-menu">
-                            <li class="menu-item-has-children">
-                              <a href="index-1.html" class="active">home v.1</a>
-                              <ul class="sub-menu">
-                                <li>
-                                  <a href="#">example v.1.1</a>
-                                </li>
-                                <li>
-                                  <a href="#">example v.1.2</a>
-                                </li>
-                                <li>
-                                  <a href="#">example v.1.3</a>
-                                </li>
-                                <li>
-                                  <a href="#">example v.1.4</a>
-                                </li>
-                              </ul>
-                            </li>
-                            <li class="menu-item-has-children">
-                              <a href="index-2.html">home v.2</a>
-                              <ul class="sub-menu">
-                                <li>
-                                  <a href="#">example v.2.1</a>
-                                </li>
-                                <li>
-                                  <a href="#">example v.2.2</a>
-                                </li>
-                                <li>
-                                  <a href="#">example v.2.3</a>
-                                </li>
-                              </ul>
-                            </li>
-                            <li class="menu-item-has-children">
-                              <a href="index-3.html">home v.3</a>
-                              <ul class="sub-menu">
-                                <li>
-                                  <a href="#">example v.3.1</a>
-                                </li>
-                                <li>
-                                  <a href="#">example v.3.2</a>
-                                </li>
-                              </ul>
-                            </li>
-                            <li class="menu-item-has-children">
-                              <a href="index-4.html">home v.4</a>
-                              <ul class="sub-menu">
-                                <li>
-                                  <a href="#">example v.4.1</a>
-                                </li>
-                              </ul>
-                            </li>
-                          </ul>
-                        </li>
-                        <li class="menu-item-has-children">
-                          <a href="#!">about</a>
-                          <ul class="sub-menu">
-                            <li><a href="about.html">about us</a></li>
-                            <li><a href="service.html">service</a></li>
-                            <li><a href="faq.html">FAQ</a></li>
-                          </ul>
-                        </li>
-                        <li>
-                          <a href="gallery.html">gallery</a>
-                        </li>
-                        <li class="menu-item-has-children">
-                          <a href="#!">contact</a>
-                          <ul class="sub-menu">
-                            <li><a href="contact.html">contact us</a></li>
-                            <li><a href="404-error.html">404 Error</a></li>
-                          </ul>
-                        </li>
-                      </ul>
+                    <!-- menu-item-list - start -->
+                    <div class="col-lg-12">
+                      <div class="menu-item-list ul-li clearfix">
+                        <ul>
+                          <li class="active">
+                            <a href="index-1.html">Home</a>
+                          </li>
+                          <li>
+                            <a href="service.html">Service</a>
+                          </li>
+                          <li>
+                            <a href="about.html">About</a>
+                          </li>
+                          <li>
+                            <a href="gallery.html">Gallery</a>
+                          </li>
+                          <li>
+                            <a href="contact.html">Contact</a>
+                          </li>
+                        </ul>
+                      </div>
                     </div>
-                  </div>
-                  <!-- menu-item-list - end -->
-
-                  <!-- menu-item-list - start -->
-                  <div class="col-lg-2">
-                    <div class="user-search-btn-group ul-li clearfix">
-                      <ul>
-                        <li>
-                          <a href="#login-modal" class="login-modal-btn">
-                            <i class="fas fa-user"></i>
-                          </a>
-                          <div
-                            id="login-modal"
-                            class="reglog-modal-wrapper mfp-hide clearfix"
-                            style="
-                              background-image: url(assets/images/login-modal-bg.jpg);
-                            "
-                          >
-                            <div class="overlay-black clearfix">
-                              <!-- leftside-content - start -->
-                              <div class="leftside-content">
-                                <div class="site-logo-wrapper mb-80">
-                                  <a href="#!" class="logo">
-                                    <img
-                                      src="assets/images/2.site-logo.png"
-                                      alt="logo_not_found"
-                                    />
-                                  </a>
-                                </div>
-                                <div class="register-login-link mb-80">
-                                  <ul>
-                                    <li class="active">
-                                      <a href="#!">Login</a>
-                                    </li>
-                                    <li><a href="#!">Register</a></li>
-                                  </ul>
-                                </div>
-                                <div class="copyright-text">
-                                  <p class="m-0">
-                                    ©2019
-                                    <a href="#!" class="yellow-color"
-                                      >Harmoni.com</a
-                                    >
-                                    all right reserved, made with
-                                    <i class="fas fa-heart"></i> by jThemes
-                                    Studio
-                                  </p>
-                                </div>
-                              </div>
-                              <!-- leftside-content - end -->
-
-                              <!-- rightside-content - start -->
-                              <div class="rightside-content text-center">
-                                <div class="mb-30">
-                                  <h2
-                                    class="form-title title-large white-color"
-                                  >
-                                    Account <strong>Login</strong>
-                                  </h2>
-                                  <span class="form-subtitle white-color"
-                                    >Login to our website, or
-                                    <strong>REGISTER</strong></span
-                                  >
-                                </div>
-
-                                <div class="fb-login-btn mb-30">
-                                  <a href="#!">
-                                    <span class="icon">
-                                      <i class="fab fa-facebook-f"></i>
-                                    </span>
-                                    login with facebook
-                                  </a>
-                                </div>
-
-                                <div class="or-text mb-30">
-                                  <span>or sign in</span>
-                                </div>
-
-                                <div class="login-form text-center mb-50">
-                                  <form action="#!">
-                                    <div class="form-item">
-                                      <input
-                                        type="email"
-                                        placeholder="example@gmail.com"
-                                      />
-                                    </div>
-                                    <div class="form-item">
-                                      <input
-                                        type="password"
-                                        placeholder="Password"
-                                      />
-                                    </div>
-                                    <button type="submit" class="login-btn">
-                                      login now
-                                    </button>
-                                  </form>
-                                </div>
-
-                                <div class="bottom-text white-color">
-                                  <p class="m-0">* Denotes mandatory field.</p>
-                                  <p class="m-0">
-                                    ** At least one telephone number is
-                                    required.
-                                  </p>
-                                </div>
-                              </div>
-                              <!-- rightside-content - end -->
-
-                              <a class="popup-modal-dismiss" href="#!">
-                                <i class="fas fa-times"></i>
-                              </a>
-                            </div>
-                          </div>
-                        </li>
-                        <li>
-                          <button
-                            type="button"
-                            class="toggle-overlay search-btn"
-                          >
-                            <i class="fas fa-search"></i>
-                          </button>
-                          <!-- search-body - start -->
-                          <div class="search-body">
-                            <div class="search-form">
-                              <form action="#">
-                                <input
-                                  class="search-input"
-                                  type="search"
-                                  placeholder="Search Here"
-                                />
-                                <div class="outer-close toggle-overlay">
-                                  <button type="button" class="search-close">
-                                    <i class="fas fa-times"></i>
-                                  </button>
-                                </div>
-                              </form>
-                            </div>
-                          </div>
-                          <!-- search-body - end -->
-                        </li>
-                      </ul>
-                    </div>
-                  </div>
-                  <!-- menu-item-list - end -->
+                    <!-- menu-item-list - end -->
                 </div>
               </div>
             </div>
@@ -398,32 +298,7 @@
           <!-- main-pages-links - start -->
           <div class="menu-link-list main-pages-links">
             <h2 class="menu-title">all home pages</h2>
-            <ul>
-              <li class="active">
-                <a href="index-1.html">
-                  <span class="icon"><i class="fas fa-home"></i></span>
-                  Home V.1
-                </a>
-              </li>
-              <li>
-                <a href="index-2.html">
-                  <span class="icon"><i class="fas fa-home"></i></span>
-                  Home V.2
-                </a>
-              </li>
-              <li>
-                <a href="index-3.html">
-                  <span class="icon"><i class="fas fa-home"></i></span>
-                  Home v.3
-                </a>
-              </li>
-              <li>
-                <a href="index-4.html">
-                  <span class="icon"><i class="fas fa-home"></i></span>
-                  Home v.4
-                </a>
-              </li>
-            </ul>
+            
           </div>
           <!-- main-pages-links - end -->
 
@@ -567,7 +442,7 @@
                       <div class="copyright-text">
                         <p class="m-0">
                           ©2019
-                          <a href="#!" class="yellow-color">Harmoni.com</a> all
+                          <a href="#!" class="yellow-color">Eventz R.com</a> all
                           right reserved, made with
                           <i class="fas fa-heart"></i> by jThemes Studio
                         </p>
@@ -663,7 +538,7 @@
                       <div class="copyright-text">
                         <p class="m-0">
                           ©2018
-                          <a href="#!" class="yellow-color">Harmoni.com</a> all
+                          <a href="#!" class="yellow-color">Eventz R.com</a> all
                           right reserved, made with
                           <i class="fas fa-heart"></i> by jThemes Studio
                         </p>
@@ -742,7 +617,7 @@
               </h3>
               <h3 class="contact-info">
                 <i class="fas fa-envelope"></i>
-                info@harmoni.com
+                info@Eventz R.com
               </h3>
             </div>
             <ul>
@@ -787,7 +662,7 @@
               <div class="slider-item-content">
                 <span class="medium-text">one stop</span>
                 <h1 class="big-text">Event Planner</h1>
-                <small class="small-text">every event sould be perfect</small>
+                <small class="small-text">Crafting Premium Experiences</small>
 
                 <div class="link-groups">
                   <a href="about.html" class="about-btn custom-btn">about us</a>
@@ -806,7 +681,7 @@
               <div class="slider-item-content">
                 <span class="medium-text">one stop</span>
                 <h1 class="big-text">Event Planner</h1>
-                <small class="small-text">every event sould be perfect</small>
+                <small class="small-text">Crafting Premium Experiences</small>
 
                 <div class="link-groups">
                   <a href="about.html" class="about-btn custom-btn">about us</a>
@@ -825,7 +700,7 @@
               <div class="slider-item-content">
                 <span class="medium-text">one stop</span>
                 <h1 class="big-text">Event Planner</h1>
-                <small class="small-text">every event sould be perfect</small>
+                <small class="small-text">Crafting Premium Experiences</small>
 
                 <div class="link-groups">
                   <a href="about.html" class="about-btn custom-btn">about us</a>
@@ -840,313 +715,6 @@
     <!-- slide-section - end
 		================================================== -->
 
-    <!-- upcomming-event-section - start
-		================================================== -->
-    <section
-      id="upcomming-event-section"
-      class="upcomming-event-section sec-ptb-100 clearfix"
-    >
-      <div class="container">
-        <!-- section-title - start -->
-        <div class="section-title text-center mb-50">
-          <small class="sub-title">upcomming events</small>
-          <h2 class="big-title">Latest <strong>Awesome Events</strong></h2>
-        </div>
-        <!-- section-title - end -->
-
-        <!-- upcomming-event-carousel - start -->
-        <div
-          id="upcomming-event-carousel"
-          class="upcomming-event-carousel owl-carousel owl-theme"
-        >
-          <!-- item - start -->
-          <div class="item">
-            <div class="event-item">
-              <div class="countdown-timer">
-                <ul class="countdown-list" data-countdown="2020/08/08"></ul>
-              </div>
-
-              <div class="event-image">
-                <img
-                  src="assets/images/upcomming-events/event-1.jpg"
-                  alt="Image_not_found"
-                />
-                <div class="post-date">
-                  <span class="date">26</span>
-                  <small class="month">june</small>
-                </div>
-              </div>
-
-              <div class="event-content">
-                <div class="event-title mb-30">
-                  <h3 class="title">The Governors Music Festival 2019</h3>
-                  <span class="ticket-price yellow-color"
-                    >Tickets from $52</span
-                  >
-                </div>
-                <div class="event-post-meta ul-li-block mb-30">
-                  <ul>
-                    <li>
-                      <span class="icon">
-                        <i class="far fa-clock"></i>
-                      </span>
-                      Start 20:00pm - 22:00pm
-                    </li>
-                    <li>
-                      <span class="icon">
-                        <i class="fas fa-map-marker-alt"></i>
-                      </span>
-                      Manhattan, New York
-                    </li>
-                  </ul>
-                </div>
-                <a href="#!" class="custom-btn"> tickets & details </a>
-              </div>
-            </div>
-          </div>
-          <!-- item - end -->
-
-          <!-- item - start -->
-          <div class="item">
-            <div class="event-item">
-              <div class="countdown-timer">
-                <ul class="countdown-list" data-countdown="2020/08/08"></ul>
-              </div>
-
-              <div class="event-image">
-                <img
-                  src="assets/images/upcomming-events/event-2.jpg"
-                  alt="Image_not_found"
-                />
-                <div class="post-date">
-                  <span class="date">28</span>
-                  <small class="month">aug</small>
-                </div>
-              </div>
-
-              <div class="event-content">
-                <div class="event-title mb-30">
-                  <h3 class="title">The Governors Music Festival 2019</h3>
-                  <span class="ticket-price yellow-color"
-                    >Tickets from $52</span
-                  >
-                </div>
-                <div class="event-post-meta ul-li-block mb-30">
-                  <ul>
-                    <li>
-                      <span class="icon">
-                        <i class="far fa-clock"></i>
-                      </span>
-                      Start 20:00pm - 22:00pm
-                    </li>
-                    <li>
-                      <span class="icon">
-                        <i class="fas fa-map-marker-alt"></i>
-                      </span>
-                      Manhattan, New York
-                    </li>
-                  </ul>
-                </div>
-                <a href="#!" class="custom-btn"> tickets & details </a>
-              </div>
-            </div>
-          </div>
-          <!-- item - end -->
-
-          <!-- item - start -->
-          <div class="item">
-            <div class="event-item">
-              <div class="countdown-timer">
-                <ul class="countdown-list" data-countdown="2020/08/08"></ul>
-              </div>
-
-              <div class="event-image">
-                <img
-                  src="assets/images/upcomming-events/event-3.jpg"
-                  alt="Image_not_found"
-                />
-                <div class="post-date">
-                  <span class="date">20</span>
-                  <small class="month">may</small>
-                </div>
-              </div>
-
-              <div class="event-content">
-                <div class="event-title mb-30">
-                  <h3 class="title">The Governors Music Festival 2019</h3>
-                  <span class="ticket-price yellow-color"
-                    >Tickets from $52</span
-                  >
-                </div>
-                <div class="event-post-meta ul-li-block mb-30">
-                  <ul>
-                    <li>
-                      <span class="icon">
-                        <i class="far fa-clock"></i>
-                      </span>
-                      Start 20:00pm - 22:00pm
-                    </li>
-                    <li>
-                      <span class="icon">
-                        <i class="fas fa-map-marker-alt"></i>
-                      </span>
-                      Manhattan, New York
-                    </li>
-                  </ul>
-                </div>
-                <a href="#!" class="custom-btn"> tickets & details </a>
-              </div>
-            </div>
-          </div>
-          <!-- item - end -->
-
-          <!-- item - start -->
-          <div class="item">
-            <div class="event-item">
-              <div class="countdown-timer">
-                <ul class="countdown-list" data-countdown="2020/08/08"></ul>
-              </div>
-
-              <div class="event-image">
-                <img
-                  src="assets/images/upcomming-events/event-1.jpg"
-                  alt="Image_not_found"
-                />
-                <div class="post-date">
-                  <span class="date">26</span>
-                  <small class="month">june</small>
-                </div>
-              </div>
-
-              <div class="event-content">
-                <div class="event-title mb-30">
-                  <h3 class="title">The Governors Music Festival 2019</h3>
-                  <span class="ticket-price yellow-color"
-                    >Tickets from $52</span
-                  >
-                </div>
-                <div class="event-post-meta ul-li-block mb-30">
-                  <ul>
-                    <li>
-                      <span class="icon">
-                        <i class="far fa-clock"></i>
-                      </span>
-                      Start 20:00pm - 22:00pm
-                    </li>
-                    <li>
-                      <span class="icon">
-                        <i class="fas fa-map-marker-alt"></i>
-                      </span>
-                      Manhattan, New York
-                    </li>
-                  </ul>
-                </div>
-                <a href="#!" class="custom-btn"> tickets & details </a>
-              </div>
-            </div>
-          </div>
-          <!-- item - end -->
-
-          <!-- item - start -->
-          <div class="item">
-            <div class="event-item">
-              <div class="countdown-timer">
-                <ul class="countdown-list" data-countdown="2020/08/08"></ul>
-              </div>
-
-              <div class="event-image">
-                <img
-                  src="assets/images/upcomming-events/event-2.jpg"
-                  alt="Image_not_found"
-                />
-                <div class="post-date">
-                  <span class="date">28</span>
-                  <small class="month">aug</small>
-                </div>
-              </div>
-
-              <div class="event-content">
-                <div class="event-title mb-30">
-                  <h3 class="title">The Governors Music Festival 2019</h3>
-                  <span class="ticket-price yellow-color"
-                    >Tickets from $52</span
-                  >
-                </div>
-                <div class="event-post-meta ul-li-block mb-30">
-                  <ul>
-                    <li>
-                      <span class="icon">
-                        <i class="far fa-clock"></i>
-                      </span>
-                      Start 20:00pm - 22:00pm
-                    </li>
-                    <li>
-                      <span class="icon">
-                        <i class="fas fa-map-marker-alt"></i>
-                      </span>
-                      Manhattan, New York
-                    </li>
-                  </ul>
-                </div>
-                <a href="#!" class="custom-btn"> tickets & details </a>
-              </div>
-            </div>
-          </div>
-          <!-- item - end -->
-
-          <!-- item - start -->
-          <div class="item">
-            <div class="event-item">
-              <div class="countdown-timer">
-                <ul class="countdown-list" data-countdown="2020/08/08"></ul>
-              </div>
-
-              <div class="event-image">
-                <img
-                  src="assets/images/upcomming-events/event-3.jpg"
-                  alt="Image_not_found"
-                />
-                <div class="post-date">
-                  <span class="date">20</span>
-                  <small class="month">may</small>
-                </div>
-              </div>
-
-              <div class="event-content">
-                <div class="event-title mb-30">
-                  <h3 class="title">The Governors Music Festival 2019</h3>
-                  <span class="ticket-price yellow-color"
-                    >Tickets from $52</span
-                  >
-                </div>
-                <div class="event-post-meta ul-li-block mb-30">
-                  <ul>
-                    <li>
-                      <span class="icon">
-                        <i class="far fa-clock"></i>
-                      </span>
-                      Start 20:00pm - 22:00pm
-                    </li>
-                    <li>
-                      <span class="icon">
-                        <i class="fas fa-map-marker-alt"></i>
-                      </span>
-                      Manhattan, New York
-                    </li>
-                  </ul>
-                </div>
-                <a href="#!" class="custom-btn"> tickets & details </a>
-              </div>
-            </div>
-          </div>
-          <!-- item - end -->
-        </div>
-        <!-- upcomming-event-carousel - end -->
-      </div>
-    </section>
-    <!-- upcomming-event-section - end
-		================================================== -->
-
     <!-- about-section - start
 		================================================== -->
     <section id="about-section" class="about-section sec-ptb-100 clearfix">
@@ -1156,7 +724,7 @@
           <div class="col-lg-4 col-md-12 col-sm-12">
             <div class="section-title text-left mb-30">
               <span class="line-style"></span>
-              <small class="sub-title">we are harmoni</small>
+              <small class="sub-title">we are Eventz R</small>
               <h2 class="big-title"><strong>No.1</strong> Events Management</h2>
               <p class="black-color mb-50">
                 Lorem ipsum dollor site amet the best consectuer adipiscing
@@ -1257,7 +825,7 @@
                 <div class="col-lg-6 col-md-12 col-sm-12">
                   <div class="section-title text-left">
                     <span class="line-style"></span>
-                    <small class="sub-title">harmoni venues</small>
+                    <small class="sub-title">Eventz R venues</small>
                     <h2 class="big-title">
                       Conference <strong>Rooms & Hotels</strong>
                     </h2>
@@ -1705,7 +1273,7 @@
             <div class="col-lg-3 col-md-12 col-sm-12">
               <div class="section-title text-left">
                 <span class="line-style"></span>
-                <small class="sub-title">harmoni events</small>
+                <small class="sub-title">Eventz R events</small>
                 <h2 class="big-title"><strong>event</strong> listing</h2>
               </div>
             </div>
@@ -3079,7 +2647,7 @@
     >
       <!-- section-title - start -->
       <div class="section-title text-center mb-50">
-        <small class="sub-title">harmoni gallery</small>
+        <small class="sub-title">Eventz R gallery</small>
         <h2 class="big-title">
           Beautiful & <strong>Unforgettable Times</strong>
         </h2>
@@ -3245,7 +2813,7 @@
         >
           <!-- expertise-item - start -->
           <div class="item">
-            <span class="expertise-title">harmoni party events</span>
+            <span class="expertise-title">Eventz R party events</span>
             <div class="expertise-item">
               <div class="image image-wrapper">
                 <img
@@ -3264,7 +2832,7 @@
 
           <!-- expertise-item - start -->
           <div class="item">
-            <span class="expertise-title">harmoni party events</span>
+            <span class="expertise-title">Eventz R party events</span>
             <div class="expertise-item">
               <div class="image image-wrapper">
                 <img
@@ -3283,7 +2851,7 @@
 
           <!-- expertise-item - start -->
           <div class="item">
-            <span class="expertise-title">harmoni party events</span>
+            <span class="expertise-title">Eventz R party events</span>
             <div class="expertise-item">
               <div class="image image-wrapper">
                 <img
@@ -3302,7 +2870,7 @@
 
           <!-- expertise-item - start -->
           <div class="item">
-            <span class="expertise-title">harmoni party events</span>
+            <span class="expertise-title">Eventz R party events</span>
             <div class="expertise-item">
               <div class="image image-wrapper">
                 <img
@@ -3321,7 +2889,7 @@
 
           <!-- expertise-item - start -->
           <div class="item">
-            <span class="expertise-title">harmoni party events</span>
+            <span class="expertise-title">Eventz R party events</span>
             <div class="expertise-item">
               <div class="image image-wrapper">
                 <img
@@ -3340,7 +2908,7 @@
 
           <!-- expertise-item - start -->
           <div class="item">
-            <span class="expertise-title">harmoni party events</span>
+            <span class="expertise-title">Eventz R party events</span>
             <div class="expertise-item">
               <div class="image image-wrapper">
                 <img
@@ -3359,7 +2927,7 @@
 
           <!-- expertise-item - start -->
           <div class="item">
-            <span class="expertise-title">harmoni party events</span>
+            <span class="expertise-title">Eventz R party events</span>
             <div class="expertise-item">
               <div class="image image-wrapper">
                 <img
@@ -3378,7 +2946,7 @@
 
           <!-- expertise-item - start -->
           <div class="item">
-            <span class="expertise-title">harmoni party events</span>
+            <span class="expertise-title">Eventz R party events</span>
             <div class="expertise-item">
               <div class="image image-wrapper">
                 <img
@@ -3397,7 +2965,7 @@
 
           <!-- expertise-item - start -->
           <div class="item">
-            <span class="expertise-title">harmoni party events</span>
+            <span class="expertise-title">Eventz R party events</span>
             <div class="expertise-item">
               <div class="image image-wrapper">
                 <img
@@ -3416,7 +2984,7 @@
 
           <!-- expertise-item - start -->
           <div class="item">
-            <span class="expertise-title">harmoni party events</span>
+            <span class="expertise-title">Eventz R party events</span>
             <div class="expertise-item">
               <div class="image image-wrapper">
                 <img
@@ -3435,7 +3003,7 @@
 
           <!-- expertise-item - start -->
           <div class="item">
-            <span class="expertise-title">harmoni party events</span>
+            <span class="expertise-title">Eventz R party events</span>
             <div class="expertise-item">
               <div class="image image-wrapper">
                 <img
@@ -3454,7 +3022,7 @@
 
           <!-- expertise-item - start -->
           <div class="item">
-            <span class="expertise-title">harmoni party events</span>
+            <span class="expertise-title">Eventz R party events</span>
             <div class="expertise-item">
               <div class="image image-wrapper">
                 <img
@@ -3476,396 +3044,6 @@
     </section>
     <!-- event-expertise-section - end
 		================================================== -->
-
-    <!-- speaker-section - start
-		================================================== -->
-    <section id="speaker-section" class="speaker-section clearfix">
-      <div
-        class="jarallax"
-        style="
-          background-image: url(assets/images/speaker/Black-White-Dubai-Wallpaper.jpg);
-        "
-      >
-        <div class="overlay-white">
-          <div class="container">
-            <!-- speaker-carousel - start -->
-            <div class="speaker-carousel">
-              <div class="slider-for">
-                <div class="item">
-                  <div class="row">
-                    <!-- speaker-image - start -->
-                    <div class="col-lg-6 col-md-12 col-sm-12">
-                      <div class="speaker-image image-wrapper text-center">
-                        <img
-                          src="assets/images/speaker/speakes1.png"
-                          alt="Image_not_found"
-                        />
-                        <span class="speaker-name"
-                          ><strong>Jenni</strong> Berthas</span
-                        >
-                      </div>
-                    </div>
-                    <!-- speaker-image - end -->
-
-                    <!-- speaker-content - start -->
-                    <div class="col-lg-6 col-md-12 col-sm-12">
-                      <div class="speaker-content">
-                        <!-- section-title - start -->
-                        <div class="section-title text-left mb-50">
-                          <span class="line-style"></span>
-                          <small class="sub-title">harmoni staffs</small>
-                          <h2 class="big-title">
-                            Professional <strong>Speakers</strong>
-                          </h2>
-                        </div>
-                        <!-- section-title - end -->
-
-                        <div class="speaker-info">
-                          <div class="speaker-title mb-30">
-                            <span class="speaker-name"
-                              ><strong>Jenni</strong> Berthas</span
-                            >
-                            <span class="work-experienc yellow-color"
-                              ><strong>15 Years</strong> experienced</span
-                            >
-                          </div>
-                          <p class="black-color mb-30">
-                            Lorem ipsum dollor site amet the best consectuer
-                            adipiscing elites sed diam nonummy nibh euismod
-                            tincidunt ut laoreet dolore magna aliquam...
-                          </p>
-                          <div class="speaker-social-network ul-li">
-                            <h3 class="title title-medium mb-15">
-                              <strong>Social</strong> Network
-                            </h3>
-                            <ul>
-                              <li>
-                                <a href="#!"
-                                  ><i class="fab fa-facebook-f"></i
-                                ></a>
-                              </li>
-                              <li>
-                                <a href="#!"><i class="fab fa-twitter"></i></a>
-                              </li>
-                              <li>
-                                <a href="#!"><i class="fab fa-twitch"></i></a>
-                              </li>
-                              <li>
-                                <a href="#!"
-                                  ><i class="fab fa-google-plus-g"></i
-                                ></a>
-                              </li>
-                              <li>
-                                <a href="#!"
-                                  ><i class="fab fa-instagram"></i
-                                ></a>
-                              </li>
-                            </ul>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <!-- speaker-content - end -->
-                  </div>
-                </div>
-
-                <div class="item">
-                  <div class="row">
-                    <!-- speaker-image - start -->
-                    <div class="col-lg-6 col-md-12 col-sm-12">
-                      <div class="speaker-image image-wrapper text-center">
-                        <img
-                          src="assets/images/speaker/speakes1.png"
-                          alt="Image_not_found"
-                        />
-                        <span class="speaker-name"
-                          ><strong>Jonathan</strong> Doe</span
-                        >
-                      </div>
-                    </div>
-                    <!-- speaker-image - end -->
-
-                    <!-- speaker-content - start -->
-                    <div class="col-lg-6 col-md-12 col-sm-12">
-                      <div class="speaker-content">
-                        <!-- section-title - start -->
-                        <div class="section-title text-left mb-50">
-                          <span class="line-style"></span>
-                          <small class="sub-title">harmoni staffs</small>
-                          <h2 class="big-title">
-                            Professional <strong>Speakers</strong>
-                          </h2>
-                        </div>
-                        <!-- section-title - end -->
-
-                        <div class="speaker-info">
-                          <div class="speaker-title mb-30">
-                            <span class="speaker-name"
-                              ><strong>Jonathan</strong> Doe</span
-                            >
-                            <span class="work-experienc yellow-color"
-                              ><strong>15 Years</strong> experienced</span
-                            >
-                          </div>
-                          <p class="black-color mb-30">
-                            Lorem ipsum dollor site amet the best consectuer
-                            adipiscing elites sed diam nonummy nibh euismod
-                            tincidunt ut laoreet dolore magna aliquam...
-                          </p>
-                          <div class="speaker-social-network ul-li">
-                            <h3 class="title title-medium mb-15">
-                              <strong>Social</strong> Network
-                            </h3>
-                            <ul>
-                              <li>
-                                <a href="#!"
-                                  ><i class="fab fa-facebook-f"></i
-                                ></a>
-                              </li>
-                              <li>
-                                <a href="#!"><i class="fab fa-twitter"></i></a>
-                              </li>
-                              <li>
-                                <a href="#!"><i class="fab fa-twitch"></i></a>
-                              </li>
-                              <li>
-                                <a href="#!"
-                                  ><i class="fab fa-google-plus-g"></i
-                                ></a>
-                              </li>
-                              <li>
-                                <a href="#!"
-                                  ><i class="fab fa-instagram"></i
-                                ></a>
-                              </li>
-                            </ul>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <!-- speaker-content - end -->
-                  </div>
-                </div>
-
-                <div class="item">
-                  <div class="row">
-                    <!-- speaker-image - start -->
-                    <div class="col-lg-6 col-md-12 col-sm-12">
-                      <div class="speaker-image image-wrapper text-center">
-                        <img
-                          src="assets/images/speaker/speakes1.png"
-                          alt="Image_not_found"
-                        />
-                        <span class="speaker-name"
-                          ><strong>Denies</strong> Suarez</span
-                        >
-                      </div>
-                    </div>
-                    <!-- speaker-image - end -->
-
-                    <!-- speaker-content - start -->
-                    <div class="col-lg-6 col-md-12 col-sm-12">
-                      <div class="speaker-content">
-                        <!-- section-title - start -->
-                        <div class="section-title text-left mb-50">
-                          <span class="line-style"></span>
-                          <small class="sub-title">harmoni staffs</small>
-                          <h2 class="big-title">
-                            Professional <strong>Speakers</strong>
-                          </h2>
-                        </div>
-                        <!-- section-title - end -->
-
-                        <div class="speaker-info">
-                          <div class="speaker-title mb-30">
-                            <span class="speaker-name"
-                              ><strong>Denies</strong> Suarez</span
-                            >
-                            <span class="work-experienc yellow-color"
-                              ><strong>15 Years</strong> experienced</span
-                            >
-                          </div>
-                          <p class="black-color mb-30">
-                            Lorem ipsum dollor site amet the best consectuer
-                            adipiscing elites sed diam nonummy nibh euismod
-                            tincidunt ut laoreet dolore magna aliquam...
-                          </p>
-                          <div class="speaker-social-network ul-li">
-                            <h3 class="title title-medium mb-15">
-                              <strong>Social</strong> Network
-                            </h3>
-                            <ul>
-                              <li>
-                                <a href="#!"
-                                  ><i class="fab fa-facebook-f"></i
-                                ></a>
-                              </li>
-                              <li>
-                                <a href="#!"><i class="fab fa-twitter"></i></a>
-                              </li>
-                              <li>
-                                <a href="#!"><i class="fab fa-twitch"></i></a>
-                              </li>
-                              <li>
-                                <a href="#!"
-                                  ><i class="fab fa-google-plus-g"></i
-                                ></a>
-                              </li>
-                              <li>
-                                <a href="#!"
-                                  ><i class="fab fa-instagram"></i
-                                ></a>
-                              </li>
-                            </ul>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <!-- speaker-content - end -->
-                  </div>
-                </div>
-
-                <div class="item">
-                  <div class="row">
-                    <!-- speaker-image - start -->
-                    <div class="col-lg-6 col-md-12 col-sm-12">
-                      <div class="speaker-image image-wrapper text-center">
-                        <img
-                          src="assets/images/speaker/speakes1.png"
-                          alt="Image_not_found"
-                        />
-                        <span class="speaker-name"
-                          ><strong>Jonathan</strong> Doe</span
-                        >
-                      </div>
-                    </div>
-                    <!-- speaker-image - end -->
-
-                    <!-- speaker-content - start -->
-                    <div class="col-lg-6 col-md-12 col-sm-12">
-                      <div class="speaker-content">
-                        <!-- section-title - start -->
-                        <div class="section-title text-left mb-50">
-                          <span class="line-style"></span>
-                          <small class="sub-title">harmoni staffs</small>
-                          <h2 class="big-title">
-                            Professional <strong>Speakers</strong>
-                          </h2>
-                        </div>
-                        <!-- section-title - end -->
-
-                        <div class="speaker-info">
-                          <div class="speaker-title mb-30">
-                            <span class="speaker-name"
-                              ><strong>Jonathan</strong> Doe</span
-                            >
-                            <span class="work-experienc yellow-color"
-                              ><strong>15 Years</strong> experienced</span
-                            >
-                          </div>
-                          <p class="black-color mb-30">
-                            Lorem ipsum dollor site amet the best consectuer
-                            adipiscing elites sed diam nonummy nibh euismod
-                            tincidunt ut laoreet dolore magna aliquam...
-                          </p>
-                          <div class="speaker-social-network ul-li">
-                            <h3 class="title title-medium mb-15">
-                              <strong>Social</strong> Network
-                            </h3>
-                            <ul>
-                              <li>
-                                <a href="#!"
-                                  ><i class="fab fa-facebook-f"></i
-                                ></a>
-                              </li>
-                              <li>
-                                <a href="#!"><i class="fab fa-twitter"></i></a>
-                              </li>
-                              <li>
-                                <a href="#!"><i class="fab fa-twitch"></i></a>
-                              </li>
-                              <li>
-                                <a href="#!"
-                                  ><i class="fab fa-google-plus-g"></i
-                                ></a>
-                              </li>
-                              <li>
-                                <a href="#!"
-                                  ><i class="fab fa-instagram"></i
-                                ></a>
-                              </li>
-                            </ul>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <!-- speaker-content - end -->
-                  </div>
-                </div>
-              </div>
-
-              <div class="slider-nav">
-                <div class="item">
-                  <div class="item-content">
-                    <span class="speaker-thumbnail">
-                      <img
-                        src="assets/images/speaker/speakes-thumbnail.png"
-                        alt="Image_not_found"
-                      />
-                    </span>
-                    <h3 class="speaker-name">Jenni Berthas</h3>
-                    <span class="sub-title">Harmoni Speaker</span>
-                  </div>
-                </div>
-
-                <div class="item">
-                  <div class="item-content">
-                    <span class="speaker-thumbnail">
-                      <img
-                        src="assets/images/speaker/speakes-thumbnail.png"
-                        alt="Image_not_found"
-                      />
-                    </span>
-                    <h3 class="speaker-name">Jonathan Doe</h3>
-                    <span class="sub-title">Harmoni Speaker</span>
-                  </div>
-                </div>
-
-                <div class="item">
-                  <div class="item-content">
-                    <span class="speaker-thumbnail">
-                      <img
-                        src="assets/images/speaker/speakes-thumbnail.png"
-                        alt="Image_not_found"
-                      />
-                    </span>
-                    <h3 class="speaker-name">Denies Suarez</h3>
-                    <span class="sub-title">Harmoni Speaker</span>
-                  </div>
-                </div>
-
-                <div class="item">
-                  <div class="item-content">
-                    <span class="speaker-thumbnail">
-                      <img
-                        src="assets/images/speaker/speakes-thumbnail.png"
-                        alt="Image_not_found"
-                      />
-                    </span>
-                    <h3 class="speaker-name">Jonathan Doe</h3>
-                    <span class="sub-title">Harmoni Speaker</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <!-- speaker-carousel - end -->
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- speaker-section - end
-		================================================== -->
-
     <!-- advertisement-section - start
 		================================================== -->
     <section
@@ -3879,7 +3057,7 @@
             Are you ready to make <strong>your Own Special Events?</strong>
           </h2>
           <p class="mb-31">
-            “Get started now, Harmoni event management PSD template.”
+            “Get started now, Eventz R event management PSD template.”
           </p>
           <a href="#!" class="purchase-btn">purchase now!</a>
         </div>
@@ -3897,7 +3075,7 @@
       <div class="container">
         <!-- section-title - start -->
         <div class="section-title text-center mb-50">
-          <small class="sub-title">we are harmoni</small>
+          <small class="sub-title">we are Eventz R</small>
           <h2 class="big-title">
             We have <strong>Best Partners & Clients</strong>
           </h2>
@@ -3914,7 +3092,7 @@
           <div class="col-lg-6 col-md-12 col-sm-12">
             <div class="partners-wrapper">
               <span class="carousel-title">
-                harmoni <strong>sponsors</strong>
+                Eventz R <strong>sponsors</strong>
               </span>
               <div
                 id="partners-carousel"
@@ -4102,7 +3280,7 @@
                   <div class="item text-center">
                     <p class="mb-30">
                       “Bring people together, or turn your passion into a
-                      business. Harmoni gives you everything you need to host
+                      business. Eventz R gives you everything you need to host
                       your best event yet. lorem ipsum diamet adispiscing
                       dispend.”
                     </p>
@@ -4115,7 +3293,7 @@
                   <div class="item text-center">
                     <p class="mb-30">
                       “Bring people together, or turn your passion into a
-                      business. Harmoni gives you everything you need to host
+                      business. Eventz R gives you everything you need to host
                       your best event yet. lorem ipsum diamet adispiscing
                       dispend.”
                     </p>
@@ -4128,7 +3306,7 @@
                   <div class="item text-center">
                     <p class="mb-30">
                       “Bring people together, or turn your passion into a
-                      business. Harmoni gives you everything you need to host
+                      business. Eventz R gives you everything you need to host
                       your best event yet. lorem ipsum diamet adispiscing
                       dispend.”
                     </p>
@@ -4175,7 +3353,7 @@
                     aria-expanded="true"
                     aria-controls="collapseone"
                   >
-                    <span>01.</span> How to join Harmoni Event Management?
+                    <span>01.</span> How to join Eventz R Event Management?
                   </button>
                 </div>
 
@@ -4188,7 +3366,7 @@
                   <div class="card-body">
                     <h3>answer</h3>
                     Bring people together, or turn your passion into a business.
-                    Harmoni gives you everything you need to host your best
+                    Eventz R gives you everything you need to host your best
                     event yet. lorem ipsum diamet.
                   </div>
                 </div>
@@ -4215,7 +3393,7 @@
                   <div class="card-body">
                     <h3>answer</h3>
                     Bring people together, or turn your passion into a business.
-                    Harmoni gives you everything you need to host your best
+                    Eventz R gives you everything you need to host your best
                     event yet. lorem ipsum diamet.
                   </div>
                 </div>
@@ -4242,7 +3420,7 @@
                   <div class="card-body">
                     <h3>answer</h3>
                     Bring people together, or turn your passion into a business.
-                    Harmoni gives you everything you need to host your best
+                    Eventz R gives you everything you need to host your best
                     event yet. lorem ipsum diamet.
                   </div>
                 </div>
@@ -4269,7 +3447,7 @@
                   <div class="card-body">
                     <h3>answer</h3>
                     Bring people together, or turn your passion into a business.
-                    Harmoni gives you everything you need to host your best
+                    Eventz R gives you everything you need to host your best
                     event yet. lorem ipsum diamet.
                   </div>
                 </div>
@@ -4304,7 +3482,7 @@
                     <span>26 June 2018</span>
                   </div>
                   <p class="m-0">
-                    Harmoni gives you everything you need to host your best
+                    Eventz R gives you everything you need to host your best
                     event yet. lorem ipsum diamet.
                   </p>
                 </div>
@@ -4326,7 +3504,7 @@
                     <span>26 June 2018</span>
                   </div>
                   <p class="m-0">
-                    Harmoni gives you everything you need to host your best
+                    Eventz R gives you everything you need to host your best
                     event yet. lorem ipsum diamet.
                   </p>
                 </div>
@@ -4348,7 +3526,7 @@
         <!-- address-info-topbar - start -->
         <div class="address-info-topbar mb-30 clearfix">
           <div class="address-info-left">
-            <h3 class="title-text">harmoni event management</h3>
+            <h3 class="title-text">Eventz R event management</h3>
             <p class="m-0">
               Apple Store, 112 Prince St New York, NY 10012, United States
               80361, United States
@@ -4413,13 +3591,13 @@
         <div class="container">
           <div class="row">
             <!-- about-wrapper - start -->
-            <div class="col-lg-4 col-md-6 col-sm-12">
+            <div class="col-lg-3 col-md-6 col-sm-12">
               <div class="about-wrapper">
                 <!-- site-logo-wrapper - start -->
-                <div class="site-logo-wrapper mb-30">
+                <div class="site-logo-wrapper mb-30 footer-logo">
                   <a href="index-1.html" class="logo">
                     <img
-                      src="assets/images/1.site-logo.png"
+                      src="./eventz_r.png"
                       alt="logo_not_found"
                     />
                   </a>
@@ -4430,163 +3608,68 @@
                   Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed
                   diam nonummy nibh euismod tincidunt ut laoreet dolore magna.
                 </p>
-
-                <!-- basic-info - start -->
-                <div class="basic-info ul-li-block mb-50">
-                  <ul>
-                    <li>
-                      <i class="fas fa-map-marker-alt"></i>
-                      100 highland ave, california, united state
-                    </li>
-                    <li>
-                      <i class="fas fa-envelope"></i>
-                      <a href="#!">contact@pantero.com</a>
-                    </li>
-                    <li>
-                      <i class="fas fa-phone"></i>
-                      <a href="#!">100 800 1234 5555</a>
-                    </li>
-                  </ul>
-                </div>
-                <!-- basic-info - end -->
-
-                <!-- social-links - start -->
-                <div class="social-links ul-li">
-                  <h3 class="social-title">network</h3>
-                  <ul>
-                    <li>
-                      <a href="#!"><i class="fab fa-facebook-f"></i></a>
-                    </li>
-                    <li>
-                      <a href="#!"><i class="fab fa-twitter"></i></a>
-                    </li>
-                    <li>
-                      <a href="#!"><i class="fab fa-twitch"></i></a>
-                    </li>
-                    <li>
-                      <a href="#!"><i class="fab fa-google-plus-g"></i></a>
-                    </li>
-                    <li>
-                      <a href="#!"><i class="fab fa-instagram"></i></a>
-                    </li>
-                  </ul>
-                </div>
-                <!-- social-links - end -->
               </div>
             </div>
             <!-- about-wrapper - end -->
 
-            <!-- usefullinks-wrapper - start -->
-            <div class="col-lg-4 col-md-6 col-sm-12">
+            <!-- quicklinks-wrapper - start -->
+            <div class="col-lg-3 col-md-6 col-sm-12">
               <div class="usefullinks-wrapper ul-li-block">
-                <h3 class="footer-item-title">useful <strong>links</strong></h3>
+                <h3 class="footer-item-title">quick <strong>links</strong></h3>
                 <ul>
-                  <li><a href="#!">About Harmoni</a></li>
-                  <li><a href="#!">Disclaimer</a></li>
-                  <li><a href="#!">Contact us</a></li>
-                  <li><a href="#!">Events Schedule</a></li>
-                  <li><a href="#!">Sponsors</a></li>
-                  <li><a href="#!">Venues</a></li>
-                  <li><a href="#!">Tickets</a></li>
-                  <li><a href="#!">Pricing Plans</a></li>
+                  <li><a href="index-1.html">Home</a></li>
+                  <li><a href="service.html">Service</a></li>
+                  <li><a href="about.html">About</a></li>
+                  <li><a href="gallery.html">Gallery</a></li>
+                  <li><a href="contact.html">Contact</a></li>
                 </ul>
               </div>
             </div>
-            <!-- usefullinks-wrapper - end -->
+            <!-- quicklinks-wrapper - end -->
 
-            <!-- instagram-wrapper - start -->
-            <div class="col-lg-4 col-md-6 col-sm-12">
-              <div class="instagram-wrapper ul-li">
-                <h3 class="footer-item-title">
-                  harmoni <strong>instagram</strong>
-                </h3>
+            <!-- services-wrapper - start -->
+            <div class="col-lg-3 col-md-6 col-sm-12">
+              <div class="usefullinks-wrapper ul-li-block">
+                <h3 class="footer-item-title">services</h3>
                 <ul>
-                  <li class="image-wrapper">
-                    <img
-                      src="assets/images/footer/instagram/img1.png"
-                      alt="Image_not_found"
-                    />
-                    <a href="#!"><i class="fab fa-instagram"></i></a>
-                  </li>
-                  <li class="image-wrapper">
-                    <img
-                      src="assets/images/footer/instagram/img2.png"
-                      alt="Image_not_found"
-                    />
-                    <a href="#!"><i class="fab fa-instagram"></i></a>
-                  </li>
-                  <li class="image-wrapper">
-                    <img
-                      src="assets/images/footer/instagram/img3.png"
-                      alt="Image_not_found"
-                    />
-                    <a href="#!"><i class="fab fa-instagram"></i></a>
-                  </li>
-                  <li class="image-wrapper">
-                    <img
-                      src="assets/images/footer/instagram/img4.png"
-                      alt="Image_not_found"
-                    />
-                    <a href="#!"><i class="fab fa-instagram"></i></a>
-                  </li>
-                  <li class="image-wrapper">
-                    <img
-                      src="assets/images/footer/instagram/img5.png"
-                      alt="Image_not_found"
-                    />
-                    <a href="#!"><i class="fab fa-instagram"></i></a>
-                  </li>
-                  <li class="image-wrapper">
-                    <img
-                      src="assets/images/footer/instagram/img6.png"
-                      alt="Image_not_found"
-                    />
-                    <a href="#!"><i class="fab fa-instagram"></i></a>
-                  </li>
+                  <li><a href="#!">Marriage Planner</a></li>
+                  <li><a href="#!">Corporate Events</a></li>
+                  <li><a href="#!">Product Launch</a></li>
+                  <li><a href="#!">Music & Stage Shows</a></li>
                 </ul>
-                <h4 class="followus-link">
-                  Follow Our Instagram <a href="#!">#Harmoni</a>
-                </h4>
               </div>
             </div>
-            <!-- instagram-wrapper - end -->
+            <!-- services-wrapper - end -->
+
+            <!-- contact-details-wrapper - start -->
+            <div class="col-lg-3 col-md-6 col-sm-12">
+              <div class="usefullinks-wrapper ul-li-block">
+                <h3 class="footer-item-title">contact <strong>details</strong></h3>
+                <div class="basic-info ul-li-block">
+                  <ul>
+                    <li>
+                      <i class="fas fa-map-marker-alt"></i>
+                      India
+                    </li>
+                    <li>
+                      <i class="fas fa-envelope">  ragu@kgk.in</i>
+                      <a href="mailto:ragu@kgk.in">WWW>eventz.inv</a>
+                    </li>
+                    <li>
+                      <i class="fas fa-phone">     98400 23241</i>
+                      
+                      <a href="tel:+9104424831111">+91-044-2483-1111</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <!-- contact-details-wrapper - end -->
           </div>
         </div>
       </div>
       <!-- footer-top - end -->
 
-      <div class="footer-bottom">
-        <div class="container">
-          <div class="row">
-            <!-- copyright-text - start -->
-            <div class="col-lg-7 col-md-12 col-sm-12">
-              <div class="copyright-text">
-                <p class="m-0">
-                  ©2018 <a href="#!" class="site-link">Harmoni.com</a> all right
-                  reserved, made with <i class="fas fa-heart"></i> by
-                  <a href="#!" class="author-link"
-                    ><strong>jThemes Studio</strong></a
-                  >
-                </p>
-              </div>
-            </div>
-            <!-- copyright-text - end -->
-
-            <!-- footer-menu - start -->
-            <div class="col-lg-5 col-md-12 col-sm-12">
-              <div class="footer-menu">
-                <ul>
-                  <li><a href="contact.html">Contact us</a></li>
-                  <li><a href="about.html">About us</a></li>
-                  <li><a href="#!">Site map</a></li>
-                  <li><a href="#!">Privacy policy</a></li>
-                </ul>
-              </div>
-            </div>
-            <!-- footer-menu - end -->
-          </div>
-        </div>
-      </div>
     </footer>
     <!-- footer-section2 - end
 		================================================== -->
