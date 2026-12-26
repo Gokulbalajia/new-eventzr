@@ -736,8 +736,7 @@
         options: options
       },
       marker: {
-        latLng: [40.725062,-74.0012177],
-        options: { icon: 'assets/images/map-mark.png' }
+        latLng: [40.725062,-74.0012177]
       }
     });
   }
